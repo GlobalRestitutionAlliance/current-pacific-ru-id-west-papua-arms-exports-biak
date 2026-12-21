@@ -1,6 +1,6 @@
 # Actor Register — Russia (Arms Exports & Pacific Strategic Ambitions)
 
-> **Repo split provenance (owner directive 2026-12-18):** migrated from `current-pacific-us-id-west-papua-december-2026-unrest` into this repo (`current-pacific-ru-id-west-papua-arms-exports-biak`). Claim IDs RU-01..06 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows.
+> **Repo split provenance (owner directive 2026-12-18):** migrated from `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` into this repo (`moana-melanesia-ru-id-west-papua-arms-exports-biak-master-litigation`). Claim IDs RU-01..06 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows.
 
 **Theater:** Indonesian-administered West Papua / Indonesia-wide (arms supply), plus recent
 geopolitical moves toward the Pacific. No direct Russian corporate footprint in PNG noted in
