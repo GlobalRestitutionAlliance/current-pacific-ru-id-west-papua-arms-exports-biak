@@ -1,0 +1,208 @@
+vector_index:
+  scope: "RU arms-transfer conduct in West Papua (RU)"
+  total_vectors: 20
+  index_total: 20
+  catalog_items: 1
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "RU-VEC-0001"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0002"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0003"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0004"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0005"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0006"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0007"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0008"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0009"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0010"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0011"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0012"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0013"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0014"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0015"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0016"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0017"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "UN documents"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0018"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0019"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "RU-VEC-0020"
+    item_id: "RU-ITEM-0001"
+    period: "2025-2026"
+    subject: "West Papua"
+    category: "Arms transfer"
+    event: "Oksibil Mi-17 crash reporting + Feb 2020 body-recovery reports; TPNPB weapons-seizure claim"
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.ohchr.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
