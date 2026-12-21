@@ -7,7 +7,7 @@ This repository belongs to the **current-events track (Track B)** of the Global 
 
 ## Offending-Nation & Provenance (owner directive 2026-12-18)
 - Offending-nation slot: `RU` - the main culprit for this repo's scope: Russia-linked entities documented in the West Papua dossier (claims `RU-01..06`).
-- Created by the per-nation split of `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation`. Migrated in: actor register `00_Master_Knowledge_Base/actors/russia.md`; actors-registry rows; pipeline capture rows. **Claim IDs are stable** - the US repo's `claim_register.md` keeps pointer rows; IDs are never reused or renumbered.
+- Created by the per-nation split of `pacific-us-west-papua-december-2026-unrest-master-litigation`. Migrated in: actor register `00_Master_Knowledge_Base/actors/russia.md`; actors-registry rows; pipeline capture rows. **Claim IDs are stable** - the US repo's `claim_register.md` keeps pointer rows; IDs are never reused or renumbered.
 - The December 2026 unrest chronology, casualties, security-response, and international-response documents remain in the US repo (the anchoring current event); this repo references them as context.
 
 ## Custodial Roles

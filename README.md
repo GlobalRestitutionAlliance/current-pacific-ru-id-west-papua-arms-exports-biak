@@ -1,8 +1,8 @@
-# moana-melanesia-ru-id-west-papua-arms-exports-biak-master-litigation
+# pacific-ru-west-papua-arms-exports-biak-master-litigation
 
 **Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `RU` - **Location:** `ID-West-Papua` - **Event:** Russian arms exports to Indonesia (West Papua deployments) & 2025 Biak airbase ambitions
 
-This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `pacific-us-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
 ## Scope
 
